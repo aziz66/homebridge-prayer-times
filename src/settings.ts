@@ -2,7 +2,7 @@ import type { PlatformConfig } from 'homebridge';
 
 export const PLATFORM_NAME = 'PrayerTimes';
 export const PLUGIN_NAME = 'homebridge-prayer-times';
-export const PLUGIN_VERSION = '1.0.5';
+export const PLUGIN_VERSION = '1.0.6';
 
 export const PRAYERS = ['Fajr', 'Sunrise', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'] as const;
 export type PrayerName = typeof PRAYERS[number];

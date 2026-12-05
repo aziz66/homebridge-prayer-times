@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6 (2026-12-05)
+
+- Added Node.js 26 support. Existing Homebridge configurations and HomeKit automations carry over when upgrading.
+- CI now installs the packaged plugin with npm's engine checks enabled and loads it on Node.js 18, 20, 22, 24, and 26.
+
 ## 1.0.5 (2026-03-24)
 
 ### Features

@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node-version: [18.x, 20.x, 22.x]
+        node-version: [18.x, 20.x, 22.x, 24.x, 26.x]
 
     steps:
       - uses: actions/checkout@v5
@@ -27,6 +27,14 @@ jobs:
 
       - name: Build the project
         run: npm run build
+
+      - name: Install and load the packaged plugin
+        run: |
+          install_dir=$(mktemp -d)
+          archive=$(npm pack --silent --pack-destination "$install_dir")
+          cd "$install_dir"
+          npm install --engine-strict --no-save "./$archive"
+          node --input-type=module -e "import 'homebridge-prayer-times'"
 
       - name: List, audit, fix outdated dependencies and build again
         run: |

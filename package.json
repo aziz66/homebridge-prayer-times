@@ -2,14 +2,14 @@
   "name": "homebridge-prayer-times",
   "displayName": "Prayer Times",
   "type": "module",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Islamic prayer times as HomeKit sensors. Automate your home around salah times.",
   "author": "Abdulaziz",
   "license": "Apache-2.0",
   "homepage": "https://github.com/aziz66/homebridge-prayer-times#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aziz66/homebridge-prayer-times.git"
+    "url": "git+https://github.com/aziz66/homebridge-prayer-times.git"
   },
   "bugs": {
     "url": "https://github.com/aziz66/homebridge-prayer-times/issues"
@@ -37,7 +37,7 @@
   ],
   "main": "dist/index.js",
   "engines": {
-    "node": "^18.17.0 || ^20.9.0 || ^22.0.0 || ^24.0.0",
+    "node": "^18.17.0 || ^20.9.0 || ^22.0.0 || ^24.0.0 || ^26.0.0",
     "homebridge": "^1.6.0 || ^2.0.0"
   },
   "scripts": {
